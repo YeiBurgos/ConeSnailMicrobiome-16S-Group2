@@ -13,7 +13,7 @@ output: html_document
 
 # =========================================================
 
-# Setup
+# Setup (remember to set up working directory before running)
 
 # =========================================================
 
